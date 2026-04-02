@@ -1,0 +1,2 @@
+# CubeSolver
+Java project
